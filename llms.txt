@@ -36,6 +36,12 @@
 - 実家の保険証券が大量に出てきた。整理の仕方は？: https://hoken.reiclam.com/questions/q-parents-papers.html
 - 障害年金は、いくらもらえる？: https://hoken.reiclam.com/questions/q-disability-pension.html
 - 団体保険と個人の保険の違いは？: https://hoken.reiclam.com/questions/q-group-insurance.html
+- 収入保障保険と定期保険、どっちがいい？: https://hoken.reiclam.com/questions/q-income-vs-term.html
+- 子どもが独立したら、保障は減らしていい？: https://hoken.reiclam.com/questions/q-after-kids.html
+- 先進医療特約って、必要？: https://hoken.reiclam.com/questions/q-advanced-medical.html
+- 共済だけで十分って、本当？: https://hoken.reiclam.com/questions/q-kyosai.html
+- 自動車保険は、更新のときに何を見直す？: https://hoken.reiclam.com/questions/q-car-renewal.html
+- 離婚したら、保険はどうなる？: https://hoken.reiclam.com/questions/q-divorce.html
 ## 約束：個人情報ゼロ（このサイト内で完結する範囲）
 - 名前・電話番号・メールアドレスは不要。計算はブラウザ内で完結し、写真は端末の外に送らない・保存しない。結果を見るのに登録は不要。
 - 資料請求・相談予約など外部サービスへ進む場合は、本人が先方で入力することになる。その境界はリンクの手前に明示する方針。
