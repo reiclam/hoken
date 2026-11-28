@@ -17,6 +17,10 @@
 - 共働きだと、死亡保障は少なくていい？: https://hoken.reiclam.com/questions/q-dual-income.html
 - 自営業は、会社員より保障が多く要る？: https://hoken.reiclam.com/questions/q-self-employed.html
 - 働けなくなったときの備えは、いくら？: https://hoken.reiclam.com/questions/q-disability.html
+- 高額療養費制度で、自己負担は最大いくら？: https://hoken.reiclam.com/questions/q-kogaku.html
+- 入院したら、実際いくらかかる？: https://hoken.reiclam.com/questions/q-hospital-cost.html
+- 医療保険と貯蓄、どっちが得？: https://hoken.reiclam.com/questions/q-medical-vs-saving.html
+- がん保険は、医療保険と別に要る？: https://hoken.reiclam.com/questions/q-cancer.html
 ## 約束：個人情報ゼロ（このサイト内で完結する範囲）
 - 名前・電話番号・メールアドレスは不要。計算はブラウザ内で完結し、写真は端末の外に送らない・保存しない。結果を見るのに登録は不要。
 - 資料請求・相談予約など外部サービスへ進む場合は、本人が先方で入力することになる。その境界はリンクの手前に明示する方針。
