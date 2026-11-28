@@ -32,6 +32,10 @@
 - 保険証券をなくした。どうすればいい？: https://hoken.reiclam.com/questions/q-lost-policy.html
 - 学資保険は要る？貯蓄と比べて？: https://hoken.reiclam.com/questions/q-gakushi.html
 - 保険を減らすときの順番は？: https://hoken.reiclam.com/questions/q-reduce-order.html
+- 親が認知症になったら、保険はどうなる？: https://hoken.reiclam.com/questions/q-parents-dementia.html
+- 実家の保険証券が大量に出てきた。整理の仕方は？: https://hoken.reiclam.com/questions/q-parents-papers.html
+- 障害年金は、いくらもらえる？: https://hoken.reiclam.com/questions/q-disability-pension.html
+- 団体保険と個人の保険の違いは？: https://hoken.reiclam.com/questions/q-group-insurance.html
 ## 約束：個人情報ゼロ（このサイト内で完結する範囲）
 - 名前・電話番号・メールアドレスは不要。計算はブラウザ内で完結し、写真は端末の外に送らない・保存しない。結果を見るのに登録は不要。
 - 資料請求・相談予約など外部サービスへ進む場合は、本人が先方で入力することになる。その境界はリンクの手前に明示する方針。
