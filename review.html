@@ -1,0 +1,35 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>写真から始める見直し計算｜保険の見直し専用AI</title><meta name="description" content="保険証券の写真を見ながらタップで確認し、生涯で払う総額を計算します。写真は端末の外に送りません。">
+<link rel="canonical" href="https://hoken.reiclam.com/review.html"><meta property="og:title" content="写真から始める見直し計算｜保険の見直し専用AI"><meta property="og:description" content="保険証券の写真を見ながらタップで確認し、生涯で払う総額を計算します。写真は端末の外に送りません。"><meta property="og:type" content="website"><meta property="og:url" content="https://hoken.reiclam.com/review.html"><meta property="og:image" content="https://hoken.reiclam.com/assets/fujii.jpg">
+<link rel="stylesheet" href="/assets/style.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-XXXXXXXXXX',{anonymize_ip:true});function helped(a){if(window.gtag){gtag('event','helped_action',{site:'hoken',action_type:a});gtag('event','calc_complete',{site:'hoken',tool:a})}}</script>
+</head><body><header><div class="in"><div class="logo">保険の見直し<span>専用AI</span></div><nav><a href="/index.html">トップ</a><a href="/review.html">見直し計算</a><a href="/need.html">必要保障額</a><a href="/quiz.html">医療クイズ</a><a href="/about.html">運営者・開示</a></nav></div></header><main>
+<section class="hero"><p class="kicker">Review Calculator</p><h1>写真から始める、見直し計算。</h1>
+<p class="lead">保険証券か「ご契約内容のお知らせ」を用意してください。写真を選ぶと、この画面の中にだけ表示されます。<strong>写真は送信されません。保存もされません。</strong>写真を見ながら、下の項目をタップで確認してください。</p></section>
+<label class="f">1. 写真を表示する（任意・端末の中だけ）</label>
+<input type="file" id="photo" accept="image/*">
+<div id="preview"></div>
+<p class="small">個人情報が気になる方は、名前・証券番号を指や付箋で隠して撮影してください。このサイトが写真を受け取ることはありません。</p>
+<label class="f">2. 保険の種類（主なものを1つ）</label>
+<div class="tap" data-k="kind"><button data-v="death">死亡保険</button><button data-v="medical">医療保険</button><button data-v="income">収入保障保険</button><button data-v="cancer">がん保険</button><button data-v="saving">貯蓄型・学資など</button></div>
+<label class="f">3. 毎月の保険料</label>
+<div class="tap" data-k="monthly"><button data-v="5000">5,000円</button><button data-v="10000">10,000円</button><button data-v="20000">20,000円</button><button data-v="35000">35,000円</button><button data-v="50000">50,000円</button></div>
+<input type="number" id="monthly2" placeholder="上のボタンにない場合はこちらに月額（円）">
+<label class="f">4. あと何年、払い続けますか</label>
+<div class="tap" data-k="years"><button data-v="5">5年</button><button data-v="10">10年</button><button data-v="20">20年</button><button data-v="30">30年</button><button data-v="40">40年・終身</button></div>
+<label class="f">5. 今の死亡保障額（死亡保険の場合）</label>
+<div class="tap" data-k="cover"><button data-v="0">なし／医療だけ</button><button data-v="500">500万円</button><button data-v="1000">1,000万円</button><button data-v="2000">2,000万円</button><button data-v="3000">3,000万円以上</button></div>
+<button class="btn" onclick="calc()">生涯でいくら払うか、計算する</button>
+<div id="out"></div>
+<div class="note"><h3>この計算の正直な限界</h3><p>これは証券の内容を自動で読み取る計算ではありません。あなたが写真を見て確認した項目から、単純な掛け算で生涯総額を出す計算です。更新型保険の将来の保険料上昇、特約の細かな条件、解約返戻金は含みません。正確な内容は証券と保険会社の案内でご確認ください。</p></div>
+<script>
+const S={};
+document.querySelectorAll('.tap').forEach(t=>{t.querySelectorAll('button').forEach(b=>{b.onclick=()=>{t.querySelectorAll('button').forEach(x=>x.classList.remove('on'));b.classList.add('on');S[t.dataset.k]=+b.dataset.v||b.dataset.v}})});
+document.getElementById('photo').addEventListener('change',e=>{const f=e.target.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{document.getElementById('preview').innerHTML='<img class="photo" alt="あなたの保険証券の写真（端末内表示）" src="'+r.result+'">'};r.readAsDataURL(f)});
+function yen(n){return Math.round(n).toLocaleString('ja-JP')+'円'}
+function calc(){const m=+document.getElementById('monthly2').value||S.monthly;const y=S.years;if(!m||!y){document.getElementById('out').innerHTML='<div class="warn">月額と「あと何年払うか」を選んでください。</div>';return}
+const total=m*12*y;const perDay=Math.round(total/(y*365));
+let msg='';if(S.kind==='medical'){msg='医療保険は、まず高額療養費制度の上限（一般的な所得区分で月およそ8〜9万円台）と比較してください。貯蓄でその上限を数か月分まかなえるなら、保険料を下げられる可能性があります。'}else if(S.kind==='death'){msg='死亡保障は金額の大きさではなく、遺族年金を引いた不足分で判断します。次の「必要保障額シミュレーション」で不足分を出してください。'}else{msg='総額を見たうえで、「この金額を、別の貯蓄や備えに回したらどうか」と比べてみてください。それが、見直しの出発点です。'}
+document.getElementById('out').innerHTML='<div class="result"><p class="small">あなたの見直し計算の結果</p><div class="big">生涯で払う総額は、約'+yen(total)+'</div><p>月'+yen(m)+' × 12か月 × '+y+'年 ＝ '+yen(total)+'。1日あたり約'+yen(perDay)+'です。</p><p>'+msg+'</p><p><a href="/need.html">必要保障額シミュレーションへ →</a>　<a href="/quiz.html">医療保険30秒クイズへ →</a></p></div>';helped('review')}
+</script>
+</main><footer><div class="in">運営：レイクラム合同会社 代表 藤井俊行（info@reiclam.com）｜ <a href="/about.html">運営者・収益の仕組み・開示</a> ｜ <a href="/method.html">計算式・前提・出典</a> ｜ <a href="/privacy.html">個人情報について</a><br>このサイトは保険の募集（勧誘・申込の媒介）はしません。情報提供と計算のサイトです。個別の商品を断定的におすすめすることはしません。計算は概算です。最終的な判断の前に、公的制度は公式情報で、契約内容は保険証券と保険会社でご確認ください。確認日：2026年11月28日。</div></footer></body></html>

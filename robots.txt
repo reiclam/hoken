@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hoken.reiclam.com/sitemap.xml
