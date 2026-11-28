@@ -10,6 +10,9 @@
 - 無料相談は、なぜ無料なの？: https://hoken.reiclam.com/questions/q-why-free.html
 - 入院が決まった。この保険は出る？: https://hoken.reiclam.com/questions/q-hospital-claim.html
 - 傷病手当金は、どうやってもらう？: https://hoken.reiclam.com/questions/q-shobyo.html
+- 保険を解約すると、損する？: https://hoken.reiclam.com/questions/q-cancel-loss.html
+- 掛け捨てと貯蓄型、結局どっちが得？: https://hoken.reiclam.com/questions/q-kakesute.html
+- 古い保険は、解約しない方がいい？: https://hoken.reiclam.com/questions/q-old-policy.html
 ## 約束：個人情報ゼロ（このサイト内で完結する範囲）
 - 名前・電話番号・メールアドレスは不要。計算はブラウザ内で完結し、写真は端末の外に送らない・保存しない。結果を見るのに登録は不要。
 - 資料請求・相談予約など外部サービスへ進む場合は、本人が先方で入力することになる。その境界はリンクの手前に明示する方針。
