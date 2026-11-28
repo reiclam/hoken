@@ -31,4 +31,11 @@ label.f{display:block;font-weight:900;margin:24px 0 4px}
 input[type=number],input[type=file]{width:100%;padding:14px;border:1px solid #bbb;font-size:16px;background:#fff}
 .result{border:3px solid var(--ink);padding:24px;margin-top:24px}.result .big{font-size:clamp(28px,5vw,42px);font-weight:900;line-height:1.25}
 .warn{border:2px solid var(--ink);padding:18px 20px;margin-top:20px;background:#fafaf8}
+ .hero{position:relative}
+.hanko{width:172px;height:172px;border:5px solid #c1272d;color:#c1272d;transform:rotate(-8deg);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-weight:900;position:absolute;top:28px;right:4px;background:rgba(255,255,255,.92);z-index:3;box-shadow:inset 0 0 0 3px #fff,inset 0 0 0 5px #c1272d;line-height:1.15;padding:12px}
+.hanko{border-radius:50%!important}
+.hanko .h1{font-size:27px;letter-spacing:.08em}
+.hanko .h2{font-size:34px;letter-spacing:.12em;border-top:2px solid #c1272d;border-bottom:2px solid #c1272d;padding:3px 2px;margin:5px 0}
+.hanko .h3{font-size:10.5px;letter-spacing:.04em;font-family:-apple-system,"Hiragino Kaku Gothic ProN",sans-serif}
+@media(max-width:760px){.hanko{position:relative;top:0;right:0;margin:0 auto 22px;width:158px;height:158px}}
 @media(max-width:760px){.grid,.grid2{grid-template-columns:1fr}.cell{border-right:none;border-bottom:1px solid var(--line)}table{display:block;overflow-x:auto;white-space:nowrap;font-size:13px}nav a{margin-left:0;margin-right:14px}}
