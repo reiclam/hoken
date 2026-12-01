@@ -18,6 +18,8 @@
 - 自営業は、会社員より保障が多く要る？: https://hoken.reiclam.com/questions/q-self-employed.html
 - 働けなくなったときの備えは、いくら？: https://hoken.reiclam.com/questions/q-disability.html
 - 高額療養費制度で、自己負担は最大いくら？: https://hoken.reiclam.com/questions/q-kogaku.html
+- 高額療養費は、2026年8月からどう変わる？: https://hoken.reiclam.com/questions/q-kogaku-reform.html
+- 生命保険料控除証明書が届いた。何を見ればいい？: https://hoken.reiclam.com/questions/q-koujo.html
 - 入院したら、実際いくらかかる？: https://hoken.reiclam.com/questions/q-hospital-cost.html
 - 医療保険と貯蓄、どっちが得？: https://hoken.reiclam.com/questions/q-medical-vs-saving.html
 - がん保険は、医療保険と別に要る？: https://hoken.reiclam.com/questions/q-cancer.html
