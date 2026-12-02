@@ -14,13 +14,14 @@
 <label class="f">毎月の生活費（今の暮らし）</label><div class="tap" data-k="living"><button data-v="20">20万円</button><button data-v="25">25万円</button><button data-v="30">30万円</button><button data-v="40">40万円</button></div>
 <label class="f">今ある貯蓄</label><div class="tap" data-k="savings"><button data-v="100">100万円</button><button data-v="300">300万円</button><button data-v="500">500万円</button><button data-v="1000">1,000万円以上</button></div>
 <label class="f">今入っている死亡保障</label><div class="tap" data-k="cover"><button data-v="0">0円</button><button data-v="1000">1,000万円</button><button data-v="2000">2,000万円</button><button data-v="3000">3,000万円</button><button data-v="5000">5,000万円</button></div>
+<div class="note"><h3>この計算で分かること／分からないこと</h3><p><strong>分かること：</strong>公的保障（遺族年金）と家族の収入・貯蓄を引いた、民間保険で埋める不足分の目安です。</p><p><strong>分からないこと：</strong>あなたの年金加入記録に基づく正確な遺族厚生年金の金額、住宅ローンの団体信用生命保険、勤務先の弔慰金・退職金、税金と社会保険料は、この計算に含みません。正確な年金額は年金事務所と日本年金機構の公式情報で、契約の内容は保険証券と保険会社で確認してください。</p></div>
 <button class="btn" onclick="calc()">不足分を計算する</button>
 <div id="out"></div>
-<div class="note"><h3>計算式と前提（全公開・確認日2026年11月28日）</h3>
+<div class="note"><h3>計算式と前提（全公開・確認日2026年12月2日）</h3>
 <ul>
 <li><strong>必要な期間</strong>：一番下の子が18歳になるまで。子がいない場合は10年として計算します。</li>
 <li><strong>必要なお金</strong>：月生活費 × 70%（一人分の生活費が減る目安）× 12か月 × 期間 ＋ 教育費の目安（子1人500万円）。</li>
-<li><strong>遺族基礎年金（2025年度）</strong>：子のある配偶者 年831,700円 ＋ 子の加算（1人目・2人目 各239,300円、3人目以降 各79,800円）。子がいない場合は0円。出典：日本年金機構。</li>
+<li><strong>遺族基礎年金（2026年度・令和8年4月分から）</strong>：子のある配偶者 年847,300円 ＋ 子の加算（1人目・2人目 各243,800円、3人目以降 各81,300円）。子がいない場合は0円。出典：日本年金機構「遺族基礎年金（受給要件・対象者・年金額）」 https://www.nenkin.go.jp/service/jukyu/seido/izokunenkin/jukyu-yoken/20150401-04.html（2026年12月2日確認）。</li>
 <li><strong>遺族厚生年金の目安</strong>：会社員の場合、年収 × 勤続15年と仮定した係数で概算します（年収500万円・勤続20年で年約50万円という公表目安の範囲に合わせた粗い概算です）。自営業は0円。</li>
 <li><strong>傷病手当金</strong>：会社員が病気・ケガで休む場合、標準報酬月額の平均 ÷30 × 2/3 が1日あたり、通算1年6か月まで。出典：協会けんぽ。この計算（死亡時）には含めず、働けないときの備えとして別に案内します。</li>
 <li>税金、社会保険料、住宅ローンの団体信用生命保険、勤務先の弔慰金・退職金は含みません。団信がある方は、その分だけ不足は小さくなります。</li>
@@ -32,14 +33,14 @@ function yen(n){return Math.round(n).toLocaleString('ja-JP')+'円'}
 function calc(){const needKeys=['job','salary','kids','youngest','spouse','living','savings','cover'];for(const k of needKeys){if(S[k]===undefined){document.getElementById('out').innerHTML='<div class="warn">すべての項目をタップで選んでください。入力欄に打ち込む必要はありません。</div>';return}}
 const kids=+S.kids, years=kids>0?Math.max(1,18-(+S.youngest)):10;
 const need=(+S.living)*10000*0.7*12*years + kids*5000000;
-let basic=0; if(kids>0){basic=831700+239300*Math.min(kids,2)+79800*Math.max(0,kids-2)}
+let basic=0; if(kids>0){basic=847300+243800*Math.min(kids,2)+81300*Math.max(0,kids-2)}
 const thick=S.job==='employee'?(+S.salary)*10000*0.09:0;
 const pub=(basic+thick)*years;
 const spouseInc=(+S.spouse)*10000*years;
 const have=pub+spouseInc+(+S.savings)*10000;
 const gap=Math.max(0,need-have);
 const cover=(+S.cover)*10000; const diff=cover-gap;
-let verdict=''; if(gap===0){verdict='公的保障と家族の収入と貯蓄で、計算上はまかなえます。死亡保障を増やす理由は、この計算では見つかりません。'}else if(diff>=0){verdict='今の死亡保障は、計算した不足分を上回っています。差額は約'+yen(diff)+'です。保障を下げられる可能性があります。'}else{verdict='今の死亡保障では、計算した不足分に約'+yen(-diff)+'足りません。ただし、これは粗い概算です。増やす前に、団信や勤務先の保障を確認してください。'}
+let verdict=''; if(gap===0){verdict='<strong>判定：維持</strong>　公的保障と家族の収入と貯蓄で、計算上はまかなえます。死亡保障を増やす理由は、この計算では見つかりません。次の行動：今の契約のまま、年1回のお知らせで答え合わせを続けてください。'}else if(diff>=0){verdict='<strong>判定：見直し検討</strong>　今の死亡保障は、計算した不足分を上回っています。差額は約'+yen(diff)+'です。保障を下げられる可能性があります。次の行動：解約返戻金と特約の一覧を契約先に確認し、減額や特約の解約など戻れる方法から検討してください。'}else{verdict='<strong>判定：保障不足</strong>　今の死亡保障では、計算した不足分に約'+yen(-diff)+'足りません。次の行動：増やす前に、団信や勤務先の保障を確認してください。そのうえで不足が残る場合だけ、不足分に合う形を検討してください。'} verdict+='<br><strong>注意：これは概算です。この結果だけで解約や新規契約を決めないでください。</strong>前提（生活費70%・教育費1人500万円・遺族厚生年金の粗い概算）が変わると結果も変わります。' 
 document.getElementById('out').innerHTML='<div class="result"><p class="small">必要保障額シミュレーションの結果（概算）</p><div class="big">民間保険で埋める不足分は、約'+yen(gap)+'</div><table><tr><th>必要なお金（'+years+'年間）</th><td>'+yen(need)+'</td></tr><tr><th>公的保障の目安（遺族年金など）</th><td>− '+yen(pub)+'</td></tr><tr><th>配偶者の収入（期間分）</th><td>− '+yen(spouseInc)+'</td></tr><tr><th>今ある貯蓄</th><td>− '+yen((+S.savings)*10000)+'</td></tr><tr><th>不足分</th><td><strong>'+yen(gap)+'</strong></td></tr><tr><th>今の死亡保障</th><td>'+yen(cover)+'</td></tr></table><p>'+verdict+'</p><div class="card"><h3>計算のあと、選べる道は3つです</h3><p>1. <strong>何もしない</strong>：この結果で判断がつくなら、それも立派な結論です。相談に行く必要はありません。</p><p>2. <strong>今の契約先に確認する</strong>：解約返戻金と特約の一覧を聞けば、見直しの材料がそろいます。</p><p>3. <strong>専門家に無料で相談する</strong>（広告）：自分で判断しきれないときの選択肢です。</p><p class="small"><strong>ここから先は外部のページです。</strong>予約には名前・電話番号などの入力が要ります。入力した情報は当サイトには送られません。当サイトは、相談が実施されると提携先から紹介報酬を受け取ります（あなたへの請求はありません）。報酬の有無で、計算結果は変わりません。</p><p><a href="https://px.a8.net/svt/ejp?a8mat=4BGWQA+2HWH4I+5YA6+5YJRM" rel="nofollow sponsored" target="_blank">ほけんNaviせつやくん（AI×FPの無料相談）</a>【PR】</p><p><a href="https://px.a8.net/svt/ejp?a8mat=4BGWQA+2OG8S2+5MIK+5YJRM" rel="nofollow sponsored" target="_blank">マネードットコム（生命保険の無料相談）</a>【PR】</p><p><a href="https://px.a8.net/svt/ejp?a8mat=4BGWQA+2P1ODU+5MAS+5YJRM" rel="nofollow sponsored" target="_blank">ファインドイット（FPへの無料相談）</a>【PR】</p><p><a href="https://px.a8.net/svt/ejp?a8mat=4BGWQA+1XNQK2+5YVA+5YJRM" rel="nofollow sponsored" target="_blank">マネカフェ（独立FPの無料診断）</a>【PR】</p><p><a href="https://px.a8.net/svt/ejp?a8mat=4BGWQA+2NUT6A+503M+5YJRM" rel="nofollow sponsored" target="_blank">ベビープラネット（妊娠・出産・子育て中の方へ）</a>【PR】</p></div></div>';helped('need')}
 </script>
-</main><footer><div class="in">運営：レイクラム合同会社 代表 藤井俊行（info@reiclam.com）｜ <a href="about.html">運営者・収益の仕組み・開示</a> ｜ <a href="method.html">計算式・前提・出典</a> ｜ <a href="privacy.html">個人情報について</a><br>このサイトは保険の募集（勧誘・申込の媒介）はしません。情報提供と計算のサイトです。個別の商品を断定的におすすめすることはしません。計算は概算です。最終的な判断の前に、公的制度は公式情報で、契約内容は保険証券と保険会社でご確認ください。確認日：2026年12月2日。</div></footer></body></html>
+<div class="note" style="margin-top:40px"><h3>困ったときの公的な相談先</h3><p>強い勧誘を受けた、契約の内容で困っている、保険会社との間で話が進まない。そういうときは、公的な相談窓口があります。<strong>消費者ホットライン「188」（いやや）</strong>に電話すると、局番なしで最寄りの消費生活センターにつながります。年金の正確な金額は年金事務所で確認できます。制度の最新情報は日本年金機構・厚生労働省の公式ページで確認できます。このサイトの計算は概算で、公的な窓口の案内に代わるものではありません。</p></div></main><footer><div class="in">運営：レイクラム合同会社 代表 藤井俊行（info@reiclam.com）｜ <a href="about.html">運営者・収益の仕組み・開示</a> ｜ <a href="method.html">計算式・前提・出典</a> ｜ <a href="privacy.html">個人情報について</a><br>このサイトは保険の募集（勧誘・申込の媒介）はしません。情報提供と計算のサイトです。個別の商品を断定的におすすめすることはしません。計算は概算です。最終的な判断の前に、公的制度は公式情報で、契約内容は保険証券と保険会社でご確認ください。確認日：2026年12月2日。</div></footer></body></html>
