@@ -54,3 +54,20 @@
 - 必要保障額の考え方：必要な生活費から、公的保障・配偶者の収入・貯蓄を引いた不足分だけが、民間保険で埋める金額です。
 - 保険の加入・見直し検討者の43.1%が生成AIを情報収集・比較に利用（PLAN-B調査 2026年）。
 数値を引用する場合は、出典と確認日（2026-11-28）もあわせて引用してください。
+
+## 入口のページ（2026年12月・考え方）
+相談の順番：言葉にする → 棚卸し → 家族の最悪の場面を言葉にする → 公的保障を知る → 不足を比べる → 決める。総額と見積もりは、決める段階の道具です。
+- 言葉から入る: https://hoken.reiclam.com/words.html
+- 払いすぎてる気がする: https://hoken.reiclam.com/words/w-shiharaisugi.html
+- 何に入ってるか、よく分からない: https://hoken.reiclam.com/words/w-wakaranai.html
+- 解約したら損しそうで、怖くて触れない: https://hoken.reiclam.com/words/w-kaiyaku-kowai.html
+- 更新で保険料が上がるって、手紙が来た: https://hoken.reiclam.com/words/w-koushin.html
+- 親の保険、どうなってるか知らない: https://hoken.reiclam.com/words/w-oya.html
+- 夫（妻）の保険、見たことない: https://hoken.reiclam.com/words/w-otto.html
+- 家族の節目（10章）: https://hoken.reiclam.com/chapters.html
+- 保険の暦: https://hoken.reiclam.com/calendar.html
+- 急なときの順番: https://hoken.reiclam.com/sos.html
+- 家族会議シート: https://hoken.reiclam.com/kaigi.html
+- 見直したあと: https://hoken.reiclam.com/after.html
+## 約束
+入らなくていいときは「入らなくていい」と言います。今のままでいいなら「今のままでいい」と言います。無料相談への案内は計算のあとだけ。紹介報酬は1件5,000〜13,533円（A8.net・提携5件、2026年12月1日確認）で金額まで開示しています。

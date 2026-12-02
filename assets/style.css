@@ -39,3 +39,9 @@ input[type=number],input[type=file]{width:100%;padding:14px;border:1px solid #bb
 .hanko .h3{font-size:10px;margin-top:2px;max-width:120px;letter-spacing:.04em;font-family:-apple-system,"Hiragino Kaku Gothic ProN",sans-serif}
 @media(max-width:760px){.hanko{position:relative;top:0;right:0;margin:0 auto 22px;width:172px;height:172px;padding:8px}.hanko .h1{font-size:21px}.hanko .h2{font-size:26px;white-space:nowrap}.hanko .h3{font-size:9px;max-width:108px}}
 @media(max-width:760px){.grid,.grid2{grid-template-columns:1fr}.cell{border-right:none;border-bottom:1px solid var(--line)}table{display:block;overflow-x:auto;white-space:nowrap;font-size:13px}nav a{margin-left:0;margin-right:14px}}
+.promise{border:3px solid var(--ink);padding:24px;margin-top:28px;background:#fff}
+.promise h2{margin-top:0;font-size:clamp(22px,3.6vw,28px)}
+.promise ul{margin:8px 0 0;padding-left:22px}
+.promise li{margin:7px 0}
+.sheet td{height:44px}
+@media print{header,footer,.noprint{display:none!important}main{padding:0 4px}.sheet td{height:38px}}
