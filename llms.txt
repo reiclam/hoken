@@ -71,3 +71,7 @@
 - 見直したあと: https://hoken.reiclam.com/after.html
 ## 約束
 入らなくていいときは「入らなくていい」と言います。今のままでいいなら「今のままでいい」と言います。無料相談への案内は計算のあとだけ。紹介報酬は1件5,000〜13,533円（A8.net・提携5件、2026年12月1日確認）で金額まで開示しています。
+
+## 一次データ（CSVで公開）
+- 台帳CSV（出典・確認日つき）: https://hoken.reiclam.com/ledger.csv
+- 計算式・前提・出典: https://hoken.reiclam.com/method.html
