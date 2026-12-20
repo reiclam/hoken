@@ -45,6 +45,7 @@
 - 自動車保険は、更新のときに何を見直す？: https://hoken.reiclam.com/questions/q-car-renewal.html
 - 火災保険・地震保険は、見直すと何が変わる？: https://hoken.reiclam.com/questions/q-kasai-jishin.html
 - ペット保険って、本当に要るの？: https://hoken.reiclam.com/questions/q-pet.html
+- 個人年金保険って、本当に要るの？: https://hoken.reiclam.com/questions/q-kojin-nenkin.html
 - 離婚したら、保険はどうなる？: https://hoken.reiclam.com/questions/q-divorce.html
 ## 約束：個人情報ゼロ（このサイト内で完結する範囲）
 - 名前・電話番号・メールアドレスは不要。計算はブラウザ内で完結し、写真は端末の外に送らない・保存しない。結果を見るのに登録は不要。
